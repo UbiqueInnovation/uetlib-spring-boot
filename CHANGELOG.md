@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 4.2.0
+
+- Remove transitive `jakarta.persistence-api`, only used for tests
+
 ## 4.1.0
 
 - `uetlib-parent` updated to
